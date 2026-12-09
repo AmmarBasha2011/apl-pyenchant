@@ -1,20 +1,20 @@
 {
-  "name": "pyenchant",
-  "package": "pyenchant",
-  "version": "1.0.0",
-  "title": "مكتبة pyenchant — مكتبة enchant للغة APL للغة APL",
-  "description": "مكتبة enchant للغة APL. كلمات عربية للغة APL تلف حزمة enchant.",
-  "entry": "pyenchant_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyenchant"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyenchant"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyenchant"
+ "name": "pyenchant",
+ "package": "pyenchant",
+ "version": "1.0.0",
+ "title": "مكتبة pyenchant للغة APL",
+ "description": "مكتبة enchant للغة APL. كلمات عربية للغة APL تلف حزمة enchant.",
+ "entry": "pyenchant_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyenchant"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyenchant"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyenchant"
 }
